@@ -1,0 +1,35 @@
+# Practical 02 – HTTP Requests, Responses, Cookies and Sessions
+
+**Objective:** To understand HTTP communication and inspect browser requests, responses and cookies using Chrome Developer Tools.
+
+### Tools Used
+- Google Chrome
+- Chrome Developer Tools
+
+### Activities Performed
+
+1. Opened `https://example.com`.
+2. Opened Chrome Developer Tools.
+3. Inspected network requests using the Network tab.
+4. Observed the GET request method.
+5. Observed HTTP status codes 304 and 200.
+6. Inspected browser cookies through Application → Storage → Cookies.
+
+### Observations
+
+| Item | Result |
+|---|---|
+| Request method | GET |
+| Main document status | 304 |
+| JavaScript resource status | 200 |
+| Cookies | No cookies displayed |
+
+### Learning Outcomes
+- Understood HTTP request and response.
+- Learned GET and POST methods.
+- Learned HTTP status codes.
+- Understood cookies and sessions.
+- Practised inspecting browser traffic.
+
+### Conclusion
+Successfully explored HTTP communication, network requests, response status codes and browser cookie storage using Chrome Developer Tools.

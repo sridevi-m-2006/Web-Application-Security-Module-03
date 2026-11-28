@@ -1,0 +1,67 @@
+# Web Application Security – Final Project Report
+
+**Internship Module:** Module 03 – Web Application Security  
+**Student:** Sridevi M.  
+**Practice Environment:** OWASP Juice Shop (Local Docker Lab)  
+**Tools Used:** Google Chrome, Chrome Developer Tools, Burp Suite Community Edition, Docker and OWASP Juice Shop
+
+## 1. Introduction
+
+This project focuses on understanding common web application security concepts and identifying security weaknesses through practical exercises in a controlled local environment.
+
+## 2. Objectives
+
+- Understand web application architecture.
+- Analyze HTTP requests and responses.
+- Learn about SQL Injection.
+- Understand Cross-Site Scripting (XSS).
+- Study Broken Access Control.
+- Understand Authentication Failures.
+- Learn security recommendations and prevention methods.
+
+## 3. Practical Activities
+
+### Practical 01 – Understanding Web Applications
+Studied frontend, backend, database and browser interactions using a login application example.
+
+### Practical 02 – HTTP Requests and Responses
+Used Chrome Developer Tools to inspect HTTP requests and responses. Observed GET requests, HTTP 200 and 304 status codes, and cookie storage.
+
+### Practical 03 – SQL Injection
+Practiced SQL Injection testing in the local OWASP Juice Shop environment. A test payload produced an HTTP 200 response and appeared to allow login. This is a potential authentication-bypass finding that requires further verification.
+
+### Practical 04 – Cross-Site Scripting (XSS)
+Tested an XSS payload in the local Juice Shop search field and observed a JavaScript alert. This demonstrated script execution in the application context.
+
+### Practical 05 – Broken Access Control
+Logged in using a customer account and attempted to access the administration page. The application returned HTTP 403 Forbidden.
+
+### Practical 06 – Authentication Failures
+Tested login with an incorrect password. The application displayed "Invalid email or password". Studied strong passwords, MFA and rate limiting.
+
+## 4. Security Findings
+
+| Area | Observation |
+|---|---|
+| SQL Injection | Potential authentication bypass; needs confirmation |
+| XSS | JavaScript alert observed in local lab |
+| Access Control | Customer was denied administration access (403) |
+| Authentication | Incorrect login was rejected |
+| HTTP | GET request and response status codes observed |
+
+## 5. Security Recommendations
+
+1. Use parameterized SQL queries.
+2. Apply input validation and output encoding.
+3. Implement Content Security Policy (CSP).
+4. Enforce role-based access control.
+5. Use strong password policies.
+6. Enable Multi-Factor Authentication.
+7. Apply rate limiting to login attempts.
+8. Monitor suspicious activity and maintain security logs.
+
+## 6. Conclusion
+
+This project provided practical exposure to web application security concepts using OWASP Juice Shop in a local testing environment. I learned how to inspect HTTP traffic, understand common vulnerabilities, observe access-control behavior and identify security improvements.
+
+**Note:** All practical testing was performed in an authorized local lab environment.

@@ -1,0 +1,72 @@
+# MODULE 03 – WEB APPLICATION SECURITY
+## Practical 05: Broken Access Control Testing
+
+**Student Name:** Sridevi M.  
+**Application:** OWASP Juice Shop  
+**Testing Environment:** Localhost (`http://localhost:3000`)  
+**Testing Tool:** Google Chrome
+
+### 1. Objective
+To understand Broken Access Control and learn how web applications restrict access based on user roles and permissions.
+
+### 2. Tools Used
+- OWASP Juice Shop
+- Google Chrome
+- Ubuntu (WSL2)
+- Docker
+
+### 3. Practical Procedure
+
+1. Started the OWASP Juice Shop application using Docker.
+2. Opened the application in Google Chrome.
+3. Navigated to the login page.
+4. Created a dummy customer account.
+5. Logged in using the customer account.
+6. Opened the account profile and observed the user role.
+7. Identified the account role as `customer`.
+8. Attempted to access the administration page:
+   `http://localhost:3000/#/administration`
+9. Observed the access restriction message.
+
+### 4. Test Results
+
+| Test | Result |
+|---|---|
+| Customer registration | Successful |
+| Customer login | Successful |
+| User role | customer |
+| Administration page access | Denied |
+| HTTP status | 403 Forbidden |
+
+### 5. Observation
+
+The application displayed the message:
+
+"403 – You are not allowed to access this page!"
+
+The normal customer account was prevented from accessing the administration page.
+
+This demonstrates that the tested access restriction worked as expected. It does not establish that all application access controls are secure.
+
+### 6. Security Recommendations
+
+- Implement Role-Based Access Control (RBAC).
+- Verify permissions on the server side.
+- Apply the principle of least privilege.
+- Deny access by default.
+- Prevent unauthorized role changes.
+- Conduct regular access-control testing.
+
+### 7. Learning Outcomes
+
+- Understood authentication and authorization.
+- Learned about customer and administrator roles.
+- Practised testing access permissions.
+- Understood HTTP 403 Forbidden.
+- Learned basic methods to prevent Broken Access Control.
+
+### 8. Conclusion
+
+This practical helped me understand how access control works in web applications. I tested a normal customer account against an administrator-only page and observed that access was denied with HTTP 403 Forbidden.
+
+**Practical Status: Completed – Customer access restriction tested.**

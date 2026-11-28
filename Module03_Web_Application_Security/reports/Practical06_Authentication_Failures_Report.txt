@@ -1,0 +1,25 @@
+Practical 06: Authentication Failures
+
+Objective:
+To understand authentication failures and security protections.
+
+Tool Used:
+OWASP Juice Shop (Local Docker Lab)
+
+Observations:
+1. Logged in using a test account.
+2. Logged out successfully.
+3. Entered an incorrect password.
+4. Application displayed "Invalid email or password".
+5. Learned about MFA, strong passwords and rate limiting.
+
+Security Recommendations:
+1. Enforce strong passwords.
+2. Enable Multi-Factor Authentication.
+3. Apply rate limiting to login attempts.
+4. Monitor suspicious login activity.
+5. Protect user accounts from brute-force attacks.
+
+Conclusion:
+This practical demonstrated how authentication errors
+can be handled and how account security can be improved.

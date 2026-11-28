@@ -1,0 +1,64 @@
+# MODULE 03 – WEB APPLICATION SECURITY
+## Practical 04: Cross-Site Scripting (XSS) Testing
+
+**Student Name:** Sridevi M.  
+**Application:** OWASP Juice Shop  
+**Testing Tool:** Google Chrome  
+**Environment:** Localhost (`http://localhost:3000`)
+
+### 1. Objective
+To understand Cross-Site Scripting (XSS), identify how injected JavaScript can execute in a browser, and learn methods to prevent XSS vulnerabilities.
+
+### 2. Tools Used
+- OWASP Juice Shop
+- Google Chrome
+- Ubuntu (WSL2)
+- Docker
+
+### 3. Practical Procedure
+
+1. Started the OWASP Juice Shop application using Docker.
+2. Opened the application in Google Chrome.
+3. Navigated to the search feature.
+4. Entered a normal test string (`hello123`).
+5. Observed the search results.
+6. Entered an XSS test input in the search field.
+7. Submitted the input and observed the browser.
+8. A JavaScript alert displaying "XSS" appeared successfully.
+
+### 4. Test Results
+
+| Test | Result |
+|---|---|
+| Normal search input | No results found |
+| XSS test input | JavaScript alert displayed |
+| Browser behaviour | Alert executed successfully |
+
+### 5. Vulnerability Observation
+
+The test demonstrated JavaScript execution through the Juice Shop search feature.
+
+This indicates an XSS issue in the tested application context. Further testing would be needed to classify the exact XSS type and assess its impact.
+
+### 6. Security Recommendations
+
+- Validate user input appropriately.
+- Use output encoding.
+- Avoid unsafe JavaScript methods such as `innerHTML` for untrusted content.
+- Implement Content Security Policy (CSP).
+- Use safe frameworks and secure coding practices.
+- Perform regular web application security testing.
+
+### 7. Learning Outcomes
+
+- Understood the concept of Cross-Site Scripting.
+- Learned about Stored, Reflected and DOM-based XSS.
+- Practised XSS testing in a local lab.
+- Observed JavaScript execution in a browser.
+- Learned methods to prevent XSS vulnerabilities.
+
+### 8. Conclusion
+
+This practical helped me understand how XSS vulnerabilities occur in web applications. I successfully demonstrated JavaScript execution in the local OWASP Juice Shop environment and learned important techniques for preventing XSS attacks.
+
+**Practical Status: Completed – XSS test demonstrated in local lab.**

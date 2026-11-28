@@ -1,0 +1,23 @@
+Practical 01: Understanding Web Applications
+
+Objective:
+To understand how web applications work.
+
+Concepts Learned:
+1. Frontend – The part of the application users see and interact with.
+2. Backend – Processes requests and application logic.
+3. Database – Stores application information.
+4. Browser – Displays the web application.
+
+Example:
+In a login application:
+- Frontend displays the login form.
+- Backend checks the login details.
+- Database stores user information.
+
+Tool Used:
+Google Chrome
+
+Conclusion:
+This practical helped me understand the basic architecture
+and working of a web application.

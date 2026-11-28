@@ -1,0 +1,71 @@
+# MODULE 03 – WEB APPLICATION SECURITY
+## Practical 03: SQL Injection Testing
+
+**Student Name:** Sridevi M.  
+**Practical:** SQL Injection Testing  
+**Application:** OWASP Juice Shop  
+**Testing Tool:** Burp Suite Community Edition  
+**Environment:** Localhost (`http://localhost:3000`)
+
+### 1. Objective
+To understand SQL Injection vulnerabilities and learn how attackers may manipulate database queries through unsafe user input.
+
+### 2. Tools Used
+- OWASP Juice Shop
+- Burp Suite Community Edition
+- Google Chrome
+- Ubuntu (WSL2)
+- Docker
+
+### 3. Practical Procedure
+
+1. Started the OWASP Juice Shop application using Docker.
+2. Opened the application in Google Chrome.
+3. Captured the login request using Burp Suite Proxy.
+4. Identified the HTTP POST request:
+   `/rest/user/login`
+5. Sent the request to Burp Repeater.
+6. Tested normal dummy login credentials.
+7. Observed the response status code.
+8. Modified the email input using a SQL Injection test string.
+9. Sent the modified request and examined the server response.
+
+### 4. Test Results
+
+| Test | HTTP Status |
+|---|---|
+| Normal dummy login | 401 Unauthorized |
+| Malformed request | 400 Bad Request |
+| Unusual input test | 500 Internal Server Error |
+| SQL Injection test | 200 OK |
+
+The SQL Injection test returned HTTP 200, and the login appeared successful in the application.
+
+### 5. Vulnerability Observation
+
+The test suggests a possible SQL Injection vulnerability that may allow authentication bypass.
+
+The successful login should be verified through application behavior and server-side evidence before considering the vulnerability fully confirmed.
+
+### 6. Security Recommendations
+
+- Use parameterized SQL queries.
+- Validate and sanitize user inputs.
+- Never build SQL queries by directly joining user input.
+- Implement secure authentication mechanisms.
+- Avoid exposing internal server error details.
+- Perform regular security testing.
+
+### 7. Learning Outcomes
+
+- Understood the basics of SQL Injection.
+- Learned how to capture HTTP requests using Burp Suite.
+- Practised modifying requests using Repeater.
+- Understood HTTP status codes.
+- Learned the importance of secure input handling.
+
+### 8. Conclusion
+
+This practical helped me understand how SQL Injection testing works in a controlled environment. I learned how to inspect login requests, modify test inputs, analyse server responses, and identify potential web application security weaknesses.
+
+**Practical Status: Completed – Initial SQL Injection test performed.**
